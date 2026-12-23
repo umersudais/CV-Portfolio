@@ -46,7 +46,7 @@ This project presents a professional curriculum vitae using an editorial magazin
 ## Project Links
 
 [- GitHub Repository: (https://github.com/umersudais/CV-Portfolio).
-- Live Website: Add your GitHub Pages URL here.
+- Live Website:https://umersudais.github.io/CV-Portfolio/
 
 ## Author
 
